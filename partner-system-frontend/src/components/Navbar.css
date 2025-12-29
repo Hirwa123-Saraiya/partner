@@ -1,0 +1,16 @@
+.navbar {
+  background: #111827;
+  color: white;
+  padding: 14px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar .role {
+  margin-right: 10px;
+  background: #374151;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 14px;
+}
